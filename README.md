@@ -13,9 +13,8 @@ most 160 characters, for the make.fun bounty
 
 ## The call
 
-The thesis is a Saturday fade: with US spot ETFs shut for the weekend, the
-flow bid that carried Friday disappears, and a thin Saturday book lets price
-sweep the stop shelf below before the close. The line commits to one dated
+The thesis is a Saturday fade: spot ETFs shut for the weekend, Friday's flow
+bid disappears, and a thin book sweeps the stop shelf below into the close. The line commits to one dated
 close, one named catalyst with its flows figure, and one level that breaks —
 no hedge, no second call.
 

@@ -7,6 +7,8 @@ import { fileURLToPath } from "node:url";
 const here = dirname(fileURLToPath(import.meta.url));
 void here;
 
+// Saturday thesis: spot ETFs go dark for the weekend, so Friday's flow bid
+// vanishes and a thin book can sweep nearby stops into the close.
 const call =
   "BTC closes Sat 12 Dec at $49,870: the weekend spot-ETF blackout strands Friday's $632M bid, and thin Saturday books sweep $50,680 stops into the close.";
 
